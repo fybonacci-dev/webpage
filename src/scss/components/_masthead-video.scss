@@ -1,0 +1,18 @@
+.masthead-video {
+    margin-top: -1.8rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 32px 0 rgba(89, 89, 91, 0.37);
+    max-width: 90vw;
+    max-height: 40vh;
+    object-fit: cover;
+    filter: brightness(0.8) contrast(1.1) saturate(1.2) blur(0.5px);
+    /* You can adjust the filter values above for different effects */
+}
+
+@media (max-width: 768px) {
+    .masthead-video {
+        max-width: 100vw;
+        max-height: 25vh;
+        border-radius: 0.5rem;
+    }
+}

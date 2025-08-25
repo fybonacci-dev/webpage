@@ -8,7 +8,7 @@ html(lang='en')
         meta(name='description', content='')
         meta(name='author', content='')
 
-        title Grayscale - Start Bootstrap Theme
+        title Fybonaccia AI
 
         link(rel='icon', type='image/x-icon', href='assets/favicon.ico')
 
@@ -27,7 +27,7 @@ html(lang='en')
         // Navigation
         nav#mainNav.navbar.navbar-expand-lg.navbar-light.fixed-top
             .container.px-4.px-lg-5
-                a.navbar-brand(href='#page-top') Start Bootstrap
+                a.navbar-brand(href='#page-top') Fybonacci
                 button.navbar-toggler.navbar-toggler-right(type='button', data-bs-toggle='collapse', data-bs-target='#navbarResponsive', aria-controls='navbarResponsive', aria-expanded='false', aria-label='Toggle navigation')
                     | Menu
                     i.fas.fa-bars
@@ -45,21 +45,23 @@ html(lang='en')
             .container.px-4.px-lg-5.d-flex.h-100.align-items-center.justify-content-center
                 .d-flex.justify-content-center
                     .text-center
-                        h1.mx-auto.my-0.text-uppercase Grayscale
-                        h2.text-white-50.mx-auto.mt-2.mb-5 A free, responsive, one page Bootstrap theme created by Start Bootstrap.
-                        a.btn.btn-primary(href='#about') Get Started
+                        // Main video instead of image
+                        video#mainVideo.masthead-video.masthead-video-margin(src='assets/img/main_drone.mp4', autoplay, loop, muted, playsinline, style='max-width:100%;height:auto;')
+                        .d-flex.justify-content-center
+                            .masthead-content.mt-7.text-center
+                                h1.my-0.text-uppercase Fybonacci
+                                h2.text-white-50.mt-2.mb-5 Innovation at Startup Speed, Built for Mission Demands.
+                                a.btn.btn-primary(href='#about') Get Started
 
         // About
         section#about.about-section.text-center
             .container.px-4.px-lg-5
                 .row.gx-4.gx-lg-5.justify-content-center
                     .col-lg-8
-                        h2.text-white.mb-4 Built with Bootstrap 5
+                        h2.text-white.mb-4 Turning Complex Problems into Field-Tested Solutions
                         p.text-white-50
-                            | Grayscale is a free Bootstrap theme created by Start Bootstrap. It can be yours right now, simply download the template on 
-                            a(href='https://startbootstrap.com/theme/grayscale/') the preview page.
-                            | The theme is open source, and you can use it for any purpose, personal or commercial.
-                img.img-fluid(src='assets/img/ipad.png', alt='...')
+                            | We design, build, and deploy AI/ML, data, and software-defined everything that works where it matters most — in the field. Fast. Secure. Scalable.
+                    img.img-fluid(src='assets/img/ipad.png', alt='iPad demo image', style='max-width:100%;height:auto;')
 
         // Projects
         section#projects.projects-section.bg-light
@@ -155,29 +157,23 @@ html(lang='en')
         // Contact
         section.contact-section.bg-black
             .container.px-4.px-lg-5
-                .row.gx-4.gx-lg-5
-                    .col-md-4.mb-3.mb-md-0
+                .row.gx-4.gx-lg-5.justify-content-center
+                    .col-md-6.col-lg-4.mb-3.mb-md-0
                         .card.py-4.h-100
                             .card-body.text-center
                                 i.fas.fa-map-marked-alt.text-primary.mb-2
                                 h4.text-uppercase.m-0 Address
                                 hr.my-4.mx-auto
-                                .small.text-black-50 4923 Market Street, Orlando FL
-                    .col-md-4.mb-3.mb-md-0
+                                .small.text-black-50 135 West Illinois Avenue, Southern Pines, NC, USA
+                    .col-md-6.col-lg-4.mb-3.mb-md-0
                         .card.py-4.h-100
                             .card-body.text-center
                                 i.fas.fa-envelope.text-primary.mb-2
                                 h4.text-uppercase.m-0 Email
                                 hr.my-4.mx-auto
                                 .small.text-black-50
-                                    a(href='#!') hello@yourdomain.com
-                    .col-md-4.mb-3.mb-md-0
-                        .card.py-4.h-100
-                            .card-body.text-center
-                                i.fas.fa-mobile-alt.text-primary.mb-2
-                                h4.text-uppercase.m-0 Phone
-                                hr.my-4.mx-auto
-                                .small.text-black-50 +1 (555) 902-8832
+                                    a(href='mailto:info@fybonacci.ai') info@fybonacci.ai
+                    // Phone contact removed
                 .social.d-flex.justify-content-center
                     a.mx-2(href='#!')
                         i.fab.fa-twitter
@@ -189,7 +185,7 @@ html(lang='en')
         // Footer
         footer.footer.bg-black.small.text-center.text-white-50
             .container.px-4.px-lg-5
-                | Copyright &copy; Your Website 2023
+                | Copyright &copy; Fybonacci 2025
 
         // Bootstrap core JS
         script(src='https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js')
